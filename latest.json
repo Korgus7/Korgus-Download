@@ -1,13 +1,13 @@
 {
-  "version": "1.0.226",
+  "version": "1.0.227",
   "url": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/KorgusSequencer-Setup.exe",
-  "notes": "Bicie: sampel z Prieskumníka pretiahneš priamo na pad. Nové tlačidlo Uložiť sadu nad padmi – uloží zvuky aj nastavenia padov do Dokumenty → Korgus → Moje sady (iný názov = nová sada, rovnaký = prepis). Sadu natiahneš späť cez prehliadač zvukov → Moje sady.",
+  "notes": "MPC: klik na nápis MPC v hornej lište zapne / vypne synchronizáciu (pravý klik = nastavenia MPC). Keď Korgus vedie, počká na zvuk z MPC (posun podľa Zmerať), aby sekvencia MPC sedela. Oprava: noty stopy MPC sa už neposielajú neskôr o oneskorenie zvukovky.",
   "files": [
     {
       "name": "Korgus Sequencer.exe",
       "url": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/Korgus%20Sequencer.exe",
-      "size": 14697984,
-      "sha256": "3e3e61fbf24dfe713b1a338d0bed858b3e765de8dfe284c1170b1565c968736f"
+      "size": 14701056,
+      "sha256": "0f6f3e75c3e6bad50ac3bc26bf78294fa12665b3407e05de48cc47dba61604bb"
     },
     {
       "name": "Korgus Inspiria.vst3",
@@ -18,9 +18,9 @@
     {
       "name": "korgus-ui.html",
       "url": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/korgus-ui.html",
-      "size": 1323394,
-      "sha256": "cd845bd9d71645a417a6875095190d730784a777d8967815144b34feff5f5eef"
+      "size": 1324662,
+      "sha256": "e2660b2c21bb1bfdfec1abdc55372c9bbb4fb44b924d68fb3048d766a85ff121"
     }
   ],
-  "notes_en": "Drums: drag a sample from Explorer straight onto a pad. New Save kit button above the pads – saves sounds and pad settings to Documents → Korgus → Moje sady (new name = new kit, same name = overwrite). Load it back via the sound browser → Moje sady."
+  "notes_en": "MPC: click the MPC label in the top bar to turn sync on / off (right click = MPC settings). When Korgus leads, it waits for the MPC sound (offset from Measure) so the MPC sequence lines up. Fix: MPC track notes are no longer sent late by the audio interface latency."
 }

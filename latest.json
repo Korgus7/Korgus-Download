@@ -1,13 +1,13 @@
 {
-  "version": "1.0.227",
+  "version": "1.0.228",
   "url": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/KorgusSequencer-Setup.exe",
-  "notes": "MPC: klik na nápis MPC v hornej lište zapne / vypne synchronizáciu (pravý klik = nastavenia MPC). Keď Korgus vedie, počká na zvuk z MPC (posun podľa Zmerať), aby sekvencia MPC sedela. Oprava: noty stopy MPC sa už neposielajú neskôr o oneskorenie zvukovky.",
+  "notes": "MPC: synchronizácia (tempo, Play a Stop) sa zapína tlačidlom SYNC na stope MPC – bez stopy MPC sa MPC nesynchronizuje a pri Play nič nespustí. Klik na nápis MPC v hornej lište otvorí nastavenia MPC.",
   "files": [
     {
       "name": "Korgus Sequencer.exe",
       "url": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/Korgus%20Sequencer.exe",
       "size": 14701056,
-      "sha256": "0f6f3e75c3e6bad50ac3bc26bf78294fa12665b3407e05de48cc47dba61604bb"
+      "sha256": "2fdfa9ea97ffac20098ea7fbc2accdf054228a60caf64b11198fb4832602c3fe"
     },
     {
       "name": "Korgus Inspiria.vst3",
@@ -18,9 +18,9 @@
     {
       "name": "korgus-ui.html",
       "url": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/korgus-ui.html",
-      "size": 1324662,
-      "sha256": "e2660b2c21bb1bfdfec1abdc55372c9bbb4fb44b924d68fb3048d766a85ff121"
+      "size": 1324956,
+      "sha256": "cfc49938d1a4db758c24e67bdd1c7f0a49f5ca68a6b23c3d0490bdcf8ca70e27"
     }
   ],
-  "notes_en": "MPC: click the MPC label in the top bar to turn sync on / off (right click = MPC settings). When Korgus leads, it waits for the MPC sound (offset from Measure) so the MPC sequence lines up. Fix: MPC track notes are no longer sent late by the audio interface latency."
+  "notes_en": "MPC: sync (tempo, Play and Stop) is switched with the SYNC button on the MPC track – without an MPC track the MPC is not synced and Play starts nothing on it. Clicking the MPC label in the top bar opens the MPC settings."
 }

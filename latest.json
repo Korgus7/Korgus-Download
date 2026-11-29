@@ -1,13 +1,13 @@
 {
-  "version": "1.0.225",
+  "version": "1.0.226",
   "url": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/KorgusSequencer-Setup.exe",
-  "notes": "Stopa MPC: zvuk MPC je v čase s ostatnými stopami (po aktualizácii stlač znova Zmerať), stopa MPC už nehrá dvojito vlastné samply Korgusa, údery na padoch 10 – 16 pri presune časti na bicu stopu nezmiznú. Vybraný riadok v bicích je výraznejší.",
+  "notes": "Bicie: sampel z Prieskumníka pretiahneš priamo na pad. Nové tlačidlo Uložiť sadu nad padmi – uloží zvuky aj nastavenia padov do Dokumenty → Korgus → Moje sady (iný názov = nová sada, rovnaký = prepis). Sadu natiahneš späť cez prehliadač zvukov → Moje sady.",
   "files": [
     {
       "name": "Korgus Sequencer.exe",
       "url": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/Korgus%20Sequencer.exe",
-      "size": 14688768,
-      "sha256": "c6d531b671ff2c19fd9af13e5514aa4bee3f9bc821cb94123aeb1d813d43e286"
+      "size": 14697984,
+      "sha256": "3e3e61fbf24dfe713b1a338d0bed858b3e765de8dfe284c1170b1565c968736f"
     },
     {
       "name": "Korgus Inspiria.vst3",
@@ -18,9 +18,9 @@
     {
       "name": "korgus-ui.html",
       "url": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/korgus-ui.html",
-      "size": 1320961,
-      "sha256": "e5b02c611bd989f21e5b5b70f20c2806d4f0cff071b61ffea0a414ef72dd6fcb"
+      "size": 1323394,
+      "sha256": "cd845bd9d71645a417a6875095190d730784a777d8967815144b34feff5f5eef"
     }
   ],
-  "notes_en": "MPC track: MPC sound is in time with the other tracks (press Measure again after updating), the MPC track no longer doubles with Korgus's own samples, hits on pads 10 – 16 no longer disappear when a part is moved to a drum track. The selected drum row is more visible."
+  "notes_en": "Drums: drag a sample from Explorer straight onto a pad. New Save kit button above the pads – saves sounds and pad settings to Documents → Korgus → Moje sady (new name = new kit, same name = overwrite). Load it back via the sound browser → Moje sady."
 }

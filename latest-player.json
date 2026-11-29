@@ -1,6 +1,6 @@
 {
-  "version": "1.0.94",
+  "version": "1.0.95",
   "url": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/player/Korgus%20Player.exe",
   "libmpv": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/player/libmpv-2.zip",
-  "notes": "Súbory sa dajú ťahať von z okna (do Prieskumníka, DAW, e-mailu) aj z panelov Commandera a z veľkého náhľadu obrázka."
+  "notes": "Súbory sa dajú ťahať aj zvonku dnu: do panelov Commandera a do Playera (zoznam, druhý panel, priečinok v strome = kopírovať; inde v okne = otvoriť)."
 }

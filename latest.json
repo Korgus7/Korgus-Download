@@ -1,13 +1,13 @@
 {
-  "version": "1.0.232",
+  "version": "1.0.233",
   "url": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/KorgusSequencer-Setup.exe",
-  "notes": "Stopa MPC: tlačidlo SYNC je úplne vpravo v riadku tlačidiel; z hlavičky zmizol výber nástroja, klaviatúra, MIDI vstup a efekty (zvuk je v MPC). Prehrať do MPC (samplovanie) – pravý klik na pad alebo audio klip.",
+  "notes": "Zjednodušené okno MIDI ovládače (bez obrázka MPC, nápoveda pod ?). Nápis MPC v hornej lište je preč.",
   "files": [
     {
       "name": "Korgus Sequencer.exe",
       "url": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/Korgus%20Sequencer.exe",
-      "size": 14717440,
-      "sha256": "9136fb4a05e7ba4fe937a0048a04bf08d501a459afc37a7c9ce81dbe2f45e8bd"
+      "size": 14715904,
+      "sha256": "fc18e9debf443b8f9e128387c287b71a4d6e48d23934880c8e898bb3cb22c6d0"
     },
     {
       "name": "Korgus Inspiria.vst3",
@@ -18,9 +18,9 @@
     {
       "name": "korgus-ui.html",
       "url": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/korgus-ui.html",
-      "size": 1326102,
-      "sha256": "419c139bfffe8c4159281c085e3b9d96e16517c8aecae4aaef5798376f6786ff"
+      "size": 1324814,
+      "sha256": "023ac1b5f44fcad8308d395a1122d7e3ba6697291ad1826efeeda7dd6087316d"
     }
   ],
-  "notes_en": "MPC track: the SYNC button sits at the far right of the button row; the instrument picker, keyboard, MIDI input and effects are gone from its header (the sound lives in the MPC). Play to MPC (sampling) – right-click a pad or audio clip."
+  "notes_en": "Simplified MIDI controllers window (no MPC picture, help under ?). The MPC label in the top bar is gone."
 }

@@ -1,13 +1,13 @@
 {
-  "version": "1.0.229",
+  "version": "1.0.230",
   "url": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/KorgusSequencer-Setup.exe",
-  "notes": "Stopa MPC: tlačidlo SYNC je širšie, úplne vpravo v riadku nástroja a keď je zapnuté, svieti na modro.",
+  "notes": "MPC: Prehrať do MPC (samplovanie) – pravý klik na pad alebo audio klip pošle zvuk cez USB do MPC; na MPC zapni SAMPLE RECORD so zdrojom USB. Tlačidlo SYNC je v hornom rade tlačidiel stopy MPC. Stlmená stopa MPC už neposiela noty do MPC.",
   "files": [
     {
       "name": "Korgus Sequencer.exe",
       "url": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/Korgus%20Sequencer.exe",
-      "size": 14701568,
-      "sha256": "e807c1e28cc7f83a74c5c535185ed67b4c438c70771201f5accb2bf846338561"
+      "size": 14716928,
+      "sha256": "e57f41241098fb29996ac765ac50c9adb432373497bf6bc0a140eade082dff01"
     },
     {
       "name": "Korgus Inspiria.vst3",
@@ -18,9 +18,9 @@
     {
       "name": "korgus-ui.html",
       "url": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/korgus-ui.html",
-      "size": 1325142,
-      "sha256": "4b203b453a35ee9fd668fc5734db2bc72efab26670bbf0123df48f5061c2403f"
+      "size": 1325701,
+      "sha256": "49b578c3b872f360459c8be1eef9a2eb58ef993e3d3204aa9c2431f70c461386"
     }
   ],
-  "notes_en": "MPC track: the SYNC button is wider, at the far right of the instrument row and lights blue when on."
+  "notes_en": "MPC: Play to MPC (sampling) – right-click a pad or audio clip to send the sound over USB to the MPC; on the MPC turn on SAMPLE RECORD with source USB. The SYNC button is in the top button row of the MPC track. A muted MPC track no longer sends notes to the MPC."
 }

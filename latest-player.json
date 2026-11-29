@@ -1,6 +1,6 @@
 {
-  "version": "1.0.93",
+  "version": "1.0.94",
   "url": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/player/Korgus%20Player.exe",
   "libmpv": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/player/libmpv-2.zip",
-  "notes": "Cesta k priečinku s ikonou na kopírovanie je úplne dole pod súbormi (ako v Total Commanderi), pole Hľadať je užšie a horná lišta voľnejšia."
+  "notes": "Súbory sa dajú ťahať von z okna (do Prieskumníka, DAW, e-mailu) aj z panelov Commandera a z veľkého náhľadu obrázka."
 }

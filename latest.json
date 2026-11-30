@@ -1,13 +1,13 @@
 {
-  "version": "1.0.234",
+  "version": "1.0.235",
   "url": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/KorgusSequencer-Setup.exe",
-  "notes": "Stopa MPC: tlačidlo POSLAŤ – pošle do MPC zvuky bicej stopy alebo uloženú sadu z Moje sady (do priečinka MPC).",
+  "notes": "Bubeník: tlačidlo Poslať do MPC vedľa Uložiť sadu – skopíruje zvuky padov do priečinka MPC. Zo stopy MPC tlačidlo POSLAŤ zmizlo.",
   "files": [
     {
       "name": "Korgus Sequencer.exe",
       "url": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/Korgus%20Sequencer.exe",
-      "size": 14728192,
-      "sha256": "80985c8e79c777240d9153eba288a8bb224adbef9b9ccf0f1374ab40fb862166"
+      "size": 14727168,
+      "sha256": "f38f891f3729a0a045546438c14f5630ca9740ba375ba8aacd851c3fe647d4dc"
     },
     {
       "name": "Korgus Inspiria.vst3",
@@ -18,9 +18,9 @@
     {
       "name": "korgus-ui.html",
       "url": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/korgus-ui.html",
-      "size": 1325921,
-      "sha256": "c4d63af932cdc6cb8e64cad63a51829501add4b9ec9fa363d9e87218fb083f0c"
+      "size": 1325106,
+      "sha256": "2d0644aa18225fc221efae4e580e5ae6ca4af668d8b8c100c8161390278fe423"
     }
   ],
-  "notes_en": "MPC track: SEND button – sends a drum track's sounds or a saved kit from Moje sady to the MPC folder."
+  "notes_en": "Drum editor: Send to MPC button next to Save kit – copies the pad sounds to the MPC folder. The SEND button on the MPC track is gone."
 }

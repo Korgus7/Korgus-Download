@@ -1,13 +1,13 @@
 {
-  "version": "1.0.235",
+  "version": "1.0.236",
   "url": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/KorgusSequencer-Setup.exe",
-  "notes": "Bubeník: tlačidlo Poslať do MPC vedľa Uložiť sadu – skopíruje zvuky padov do priečinka MPC. Zo stopy MPC tlačidlo POSLAŤ zmizlo.",
+  "notes": "Poslať do MPC: zvuky idú na kartu do MPC-Sample\\Samples, po odoslaní sa ukáže, kde ich na MPC nájdeš (pad → SAMPLE SELECT → B2 External → MPC-Sample → Samples). WAV pre MPC bez nadbytočného bloku JUNK.",
   "files": [
     {
       "name": "Korgus Sequencer.exe",
       "url": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/Korgus%20Sequencer.exe",
-      "size": 14727168,
-      "sha256": "f38f891f3729a0a045546438c14f5630ca9740ba375ba8aacd851c3fe647d4dc"
+      "size": 14732800,
+      "sha256": "d9e826d89d664477bf802ffcbfe6337b834d8143f02c74a5e7662d4b6ccccc54"
     },
     {
       "name": "Korgus Inspiria.vst3",
@@ -18,9 +18,9 @@
     {
       "name": "korgus-ui.html",
       "url": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/korgus-ui.html",
-      "size": 1325106,
-      "sha256": "2d0644aa18225fc221efae4e580e5ae6ca4af668d8b8c100c8161390278fe423"
+      "size": 1325599,
+      "sha256": "2fba43a53720d1940fc4fcb517d6c01b665fbd159883910bba7afea8f5af5c8f"
     }
   ],
-  "notes_en": "Drum editor: Send to MPC button next to Save kit – copies the pad sounds to the MPC folder. The SEND button on the MPC track is gone."
+  "notes_en": "Send to MPC: sounds go to MPC-Sample\\Samples on the card; after sending a hint shows where to find them on the MPC (pad → SAMPLE SELECT → B2 External → MPC-Sample → Samples). WAVs for the MPC without the extra JUNK chunk."
 }

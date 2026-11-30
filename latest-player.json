@@ -1,6 +1,6 @@
 {
-  "version": "1.0.98",
+  "version": "1.0.99",
   "url": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/player/Korgus%20Player.exe",
   "libmpv": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/player/libmpv-2.zip",
-  "notes": "Commander: veľkosť písma cez Ctrl + koliesko (Ctrl +/−, Ctrl 0 = normálne); USB disk má vlastnú ikonu a na pravé tlačidlo Vysunúť. Player si pamätá zobrazenie (kocky/zoznam, aj pre jednotlivé priečinky), vybratý súbor v kockách má zreteľný rám a písmo v strome priečinkov sa dá zväčšiť."
+  "notes": "Commander: história priečinkov (Alt+←/→/↓), filter v paneli (Ctrl+F12), front kopírovania, kontrolné súčty SHA256/MD5 (vytvoriť a overiť), atribúty a dátum súborov, ikony CMD a Shell (pravé tlačidlo = ako správca), príkazový riadok dole sa dá vypnúť. Po zmene farby alebo jazyka sa Player sám znova spustí."
 }

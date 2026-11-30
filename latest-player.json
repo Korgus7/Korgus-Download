@@ -1,6 +1,6 @@
 {
-  "version": "1.0.96",
+  "version": "1.0.97",
   "url": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/player/Korgus%20Player.exe",
   "libmpv": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/player/libmpv-2.zip",
-  "notes": "Commander: prenos cez FTP ukazuje priebeh v okne uprostred. Ikona Vymeniť (a Ctrl+U) vymení ľavý a pravý panel. Premenovanie ako v Total Commanderi: klik na názov už vybraného súboru a chvíľu počkať (aj v Playeri)."
+  "notes": "Commander: FTP sa pripojí do aktívneho panelu. Vymeniť (Ctrl+U) vymení panely aj s FTP, archívom a sieťou. Pri premenovaní sa označí len názov, prípona ostane. Keď je okno priebehu uprostred, dole sa druhý priebeh neukazuje."
 }

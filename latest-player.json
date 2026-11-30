@@ -1,6 +1,6 @@
 {
-  "version": "1.0.97",
+  "version": "1.0.98",
   "url": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/player/Korgus%20Player.exe",
   "libmpv": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/player/libmpv-2.zip",
-  "notes": "Commander: FTP sa pripojí do aktívneho panelu. Vymeniť (Ctrl+U) vymení panely aj s FTP, archívom a sieťou. Pri premenovaní sa označí len názov, prípona ostane. Keď je okno priebehu uprostred, dole sa druhý priebeh neukazuje."
+  "notes": "Commander: veľkosť písma cez Ctrl + koliesko (Ctrl +/−, Ctrl 0 = normálne); USB disk má vlastnú ikonu a na pravé tlačidlo Vysunúť. Player si pamätá zobrazenie (kocky/zoznam, aj pre jednotlivé priečinky), vybratý súbor v kockách má zreteľný rám a písmo v strome priečinkov sa dá zväčšiť."
 }

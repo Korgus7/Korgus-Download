@@ -1,13 +1,13 @@
 {
-  "version": "1.0.233",
+  "version": "1.0.234",
   "url": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/KorgusSequencer-Setup.exe",
-  "notes": "Zjednodušené okno MIDI ovládače (bez obrázka MPC, nápoveda pod ?). Nápis MPC v hornej lište je preč.",
+  "notes": "Stopa MPC: tlačidlo POSLAŤ – pošle do MPC zvuky bicej stopy alebo uloženú sadu z Moje sady (do priečinka MPC).",
   "files": [
     {
       "name": "Korgus Sequencer.exe",
       "url": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/Korgus%20Sequencer.exe",
-      "size": 14715904,
-      "sha256": "fc18e9debf443b8f9e128387c287b71a4d6e48d23934880c8e898bb3cb22c6d0"
+      "size": 14728192,
+      "sha256": "80985c8e79c777240d9153eba288a8bb224adbef9b9ccf0f1374ab40fb862166"
     },
     {
       "name": "Korgus Inspiria.vst3",
@@ -18,9 +18,9 @@
     {
       "name": "korgus-ui.html",
       "url": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/korgus-ui.html",
-      "size": 1324814,
-      "sha256": "023ac1b5f44fcad8308d395a1122d7e3ba6697291ad1826efeeda7dd6087316d"
+      "size": 1325921,
+      "sha256": "c4d63af932cdc6cb8e64cad63a51829501add4b9ec9fa363d9e87218fb083f0c"
     }
   ],
-  "notes_en": "Simplified MIDI controllers window (no MPC picture, help under ?). The MPC label in the top bar is gone."
+  "notes_en": "MPC track: SEND button – sends a drum track's sounds or a saved kit from Moje sady to the MPC folder."
 }

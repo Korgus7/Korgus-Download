@@ -1,6 +1,6 @@
 {
-  "version": "1.0.99",
+  "version": "1.0.101",
   "url": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/player/Korgus%20Player.exe",
   "libmpv": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/player/libmpv-2.zip",
-  "notes": "Commander: história priečinkov (Alt+←/→/↓), filter v paneli (Ctrl+F12), front kopírovania, kontrolné súčty SHA256/MD5 (vytvoriť a overiť), atribúty a dátum súborov, ikony CMD a Shell (pravé tlačidlo = ako správca), príkazový riadok dole sa dá vypnúť. Po zmene farby alebo jazyka sa Player sám znova spustí."
+  "notes": "Commander: stĺpec Atr. (atribúty r a h s, zapneš v Stĺpce), výraznejšie oddeľovače stĺpcov – ľahšie sa chytajú. Player: tlačidlo Stop funguje aj pri MIDI, nové tlačidlo Auto (autoplay – skladba alebo MIDI hrá hneď po kliknutí), výrez z MIDI sa dá uložiť do WAV (ťahaním po notách), F3 prepne do Commandera v tom istom priečinku a na tom istom súbore, v strome priečinkov pravý klik → Otvoriť v Commanderi."
 }

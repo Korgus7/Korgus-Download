@@ -1,6 +1,6 @@
 {
-  "version": "1.0.101",
+  "version": "1.0.102",
   "url": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/player/Korgus%20Player.exe",
   "libmpv": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/player/libmpv-2.zip",
-  "notes": "Commander: stĺpec Atr. (atribúty r a h s, zapneš v Stĺpce), výraznejšie oddeľovače stĺpcov – ľahšie sa chytajú. Player: tlačidlo Stop funguje aj pri MIDI, nové tlačidlo Auto (autoplay – skladba alebo MIDI hrá hneď po kliknutí), výrez z MIDI sa dá uložiť do WAV (ťahaním po notách), F3 prepne do Commandera v tom istom priečinku a na tom istom súbore, v strome priečinkov pravý klik → Otvoriť v Commanderi."
+  "notes": "Zoznam: triedenie podľa formátu, nadpisy vľavo. Commander: jemné oddeľovače ako v Playeri, odstup veľkosti a dátumu. Krajšie a jednotné menu, nastavenia Playera ako v Commanderi."
 }

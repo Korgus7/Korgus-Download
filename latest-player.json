@@ -1,6 +1,6 @@
 {
-  "version": "1.0.103",
+  "version": "1.0.104",
   "url": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/player/Korgus%20Player.exe",
   "libmpv": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/player/libmpv-2.zip",
-  "notes": "Ikony súborov a žlté priečinky z Windows (Commander aj zoznam, dá sa vypnúť). Súbor z Prieskumníka sa otvorí v Playeri. Užší stĺpec Atr."
+  "notes": "Commander: mobil cez USB v lište diskov – prehliadanie a kopírovanie F5 oboma smermi."
 }

@@ -1,6 +1,6 @@
 {
-  "version": "1.0.106",
+  "version": "1.0.107",
   "url": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/player/Korgus%20Player.exe",
   "libmpv": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/player/libmpv-2.zip",
-  "notes": "Mobil cez USB: priečinky v mobile sa už zobrazia."
+  "notes": "Poistky: Player sa po zatvorení vždy ukončí (neostane bežať skrytý), mobil sa zisťuje na pozadí, inštalátor nespúšťa Player ako správcu, chyba aktualizácie sa ukáže v okne."
 }

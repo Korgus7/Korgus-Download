@@ -1,6 +1,6 @@
 {
-  "version": "1.0.108",
+  "version": "1.0.110",
   "url": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/player/Korgus%20Player.exe",
   "libmpv": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/player/libmpv-2.zip",
-  "notes": "Modrá horná lišta s bielymi ikonami (ako v NC). Commander: tlačidlá FTP až Shell vpravo. F3 z Commandera nespustí skladbu bez Auto, návrat ju zastaví."
+  "notes": "Vlna oceľovomodrá. Priečinky všade jednou farbou (žlté ako vo Windows), strom s ikonami z Windows, disky bledosivé."
 }

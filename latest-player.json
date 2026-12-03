@@ -1,6 +1,6 @@
 {
-  "version": "1.0.112",
+  "version": "1.0.113",
   "url": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/player/Korgus%20Player.exe",
   "libmpv": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/player/libmpv-2.zip",
-  "notes": "Commander: vyššia lišta diskov s bielymi diskami. Pole hľadania zaoblené a nižšie, bez textu. Aktualizácia sa nezastaví, keď starý súbor drží iný Player."
+  "notes": "Commander: ploché dvojfarebné ikony diskov ako v TC, vyššia lišta diskov."
 }

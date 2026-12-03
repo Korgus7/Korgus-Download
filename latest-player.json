@@ -1,6 +1,6 @@
 {
-  "version": "1.0.114",
+  "version": "1.0.115",
   "url": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/player/Korgus%20Player.exe",
   "libmpv": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/player/libmpv-2.zip",
-  "notes": "Commander: nový Prehľad diskov – jeden riadok na disk, ploché čiary obsadenia, okno s tieňom a krížikom."
+  "notes": "Jednotné vyskakovacie okná (nápisy v strede, biele tlačidlá s rámikom, tieň), menší FTP panel s chybou priamo v ňom, krížik namiesto Zavrieť, nový vzhľad kopírovania, po Zrušiť ostanú už skopírované súbory, modrá aktívna ikona."
 }

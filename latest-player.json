@@ -1,6 +1,6 @@
 {
-  "version": "1.0.116",
+  "version": "1.0.117",
   "url": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/player/Korgus%20Player.exe",
   "libmpv": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/player/libmpv-2.zip",
-  "notes": "Prepínač Player/Commander ako jedno tlačidlo (ukazuje, kam sa prepneš), nadpis okna ukazuje, kde si. Zapnuté tlačidlo v lište Commandera je modré."
+  "notes": "FTP svieti modro, keď je pripojené. Rýchly priečinok, v ktorom si, svieti modro. Nadpisy a tlačidlá vo všetkých oknách v strede (aj Premenovať v Playeri)."
 }

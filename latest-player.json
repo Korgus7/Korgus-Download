@@ -1,6 +1,6 @@
 {
-  "version": "1.0.117",
+  "version": "1.0.118",
   "url": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/player/Korgus%20Player.exe",
   "libmpv": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/player/libmpv-2.zip",
-  "notes": "FTP svieti modro, keď je pripojené. Rýchly priečinok, v ktorom si, svieti modro. Nadpisy a tlačidlá vo všetkých oknách v strede (aj Premenovať v Playeri)."
+  "notes": "Nová ikona (biela s modrým trojuholníkom). Zlatá farba odstránená – hviezdičky, označené súbory, hodnotenie a ostatné akcenty sú modré. Priečinky ostávajú žlté."
 }

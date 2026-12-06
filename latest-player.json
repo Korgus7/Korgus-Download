@@ -1,6 +1,6 @@
 {
-  "version": "1.0.118",
+  "version": "1.0.119",
   "url": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/player/Korgus%20Player.exe",
   "libmpv": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/player/libmpv-2.zip",
-  "notes": "Nová ikona (biela s modrým trojuholníkom). Zlatá farba odstránená – hviezdičky, označené súbory, hodnotenie a ostatné akcenty sú modré. Priečinky ostávajú žlté."
+  "notes": "Commander: hromadné premenovanie (Ctrl+M) v jednom okne ako v TC – masky, hľadať a nahradiť, veľké/malé, počítadlo, živý náhľad, Späť; funguje aj na FTP. Porovnanie obsahu v okne vedľa seba so zvýraznením rozdielov (aj súbory z FTP). Hamburger s nástrojmi úplne vľavo, ozubené koliesko len nastavenia. Odpojenie FTP spojenie naozaj zavrie."
 }

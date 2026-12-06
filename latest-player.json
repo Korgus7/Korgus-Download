@@ -1,6 +1,6 @@
 {
-  "version": "1.0.119",
+  "version": "1.0.120",
   "url": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/player/Korgus%20Player.exe",
   "libmpv": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/player/libmpv-2.zip",
-  "notes": "Commander: hromadné premenovanie (Ctrl+M) v jednom okne ako v TC – masky, hľadať a nahradiť, veľké/malé, počítadlo, živý náhľad, Späť; funguje aj na FTP. Porovnanie obsahu v okne vedľa seba so zvýraznením rozdielov (aj súbory z FTP). Hamburger s nástrojmi úplne vľavo, ozubené koliesko len nastavenia. Odpojenie FTP spojenie naozaj zavrie."
+  "notes": "Hamburger s nástrojmi úplne vľavo aj v Playeri (import fotiek, aktualizácie, návod, O programe), ozubené koliesko len nastavenia. Commander: hromadné premenovanie (Ctrl+M) a porovnanie obsahu v oknách ako v TC, aj na FTP. Odpojenie FTP spojenie naozaj zavrie."
 }

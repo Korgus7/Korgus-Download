@@ -1,13 +1,13 @@
 {
-  "version": "1.0.236",
+  "version": "1.0.238",
   "url": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/KorgusSequencer-Setup.exe",
-  "notes": "Poslať do MPC: zvuky idú na kartu do MPC-Sample\\Samples, po odoslaní sa ukáže, kde ich na MPC nájdeš (pad → SAMPLE SELECT → B2 External → MPC-Sample → Samples). WAV pre MPC bez nadbytočného bloku JUNK.",
+  "notes": "Nová ikona programu (biela so štvorčekmi). Jemnejší vzhľad: jedno písmo Segoe UI bez tučného, biele ikony na lištách, tlmenejšie a tmavšie hlavičky stôp, tenší posuvník hlasitosti, menšie výbery, modrý pás pri načítaní.",
   "files": [
     {
       "name": "Korgus Sequencer.exe",
       "url": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/Korgus%20Sequencer.exe",
-      "size": 14732800,
-      "sha256": "d9e826d89d664477bf802ffcbfe6337b834d8143f02c74a5e7662d4b6ccccc54"
+      "size": 14727680,
+      "sha256": "0c950b91b279ce969bb734b1f3d4481347a33a4c4069fb1af747ed0271f29912"
     },
     {
       "name": "Korgus Inspiria.vst3",
@@ -18,9 +18,9 @@
     {
       "name": "korgus-ui.html",
       "url": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/korgus-ui.html",
-      "size": 1325599,
-      "sha256": "2fba43a53720d1940fc4fcb517d6c01b665fbd159883910bba7afea8f5af5c8f"
+      "size": 1327135,
+      "sha256": "534f36c8842025cc83686a68379aeba3dd6410d79b375892e82e5ec7c3cf183a"
     }
   ],
-  "notes_en": "Send to MPC: sounds go to MPC-Sample\\Samples on the card; after sending a hint shows where to find them on the MPC (pad → SAMPLE SELECT → B2 External → MPC-Sample → Samples). WAVs for the MPC without the extra JUNK chunk."
+  "notes_en": "New program icon (white with squares). Softer look: one Segoe UI font without bold, white icons on the bars, calmer and darker track headers, thinner volume slider, smaller selectors, blue loading bar."
 }

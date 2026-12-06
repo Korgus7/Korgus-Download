@@ -464,6 +464,7 @@ svg.mi{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.4;str
 #boot .bt{font:600 22px 'Segoe UI',system-ui,sans-serif;letter-spacing:.14em;color:#2d4362}
 #boot .bs{color:#4a5563}
 #boot .bb{height:6px;background:#dde1e6;border:0;border-radius:3px}
+#boot .bb i{background:#4f6f91;box-shadow:none}
 
 /* hlavicky stop: ploche tlacidla, ciarove ikony, plocha hlasitost */
 .ntr .grp{border:0;gap:3px;overflow:visible}
@@ -531,6 +532,39 @@ svg.mi{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.4;str
 .segc button{flex:1;min-width:0;height:28px;padding:0 8px;background:#fff;border:1px solid #c9cfd6;border-radius:3px;color:#1f2833;font-size:13px;cursor:pointer;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .segc button:hover{background:#e1e8f1}
 .segc button.on{background:#2d4362;border-color:#2d4362;color:#fff}
+
+/* ===== Korgus styl: povodne farby, jednotne pismo Segoe UI bez tucneho a biele ikony na listach ===== */
+body{font:12.5px 'Segoe UI',system-ui,-apple-system,sans-serif}
+button,.btn,select,input,textarea,.tb,.mnu{font-family:'Segoe UI',system-ui,sans-serif}
+body *:not(svg):not(svg *){font-weight:400!important}
+b,strong{font-weight:400!important}
+.lcd,.lcdIn{font-family:Consolas,'Cascadia Mono','Courier New',monospace}
+#topTb .mnu{font-size:13.5px}
+#topTb .tbTitle{font-size:13px;letter-spacing:.22em}
+.win:not(.dlg)>.tb{font-size:12.5px;letter-spacing:.01em}
+.tb button{background:transparent;border:1px solid transparent;color:#eef2f7;box-shadow:none}
+.tb button:hover{background:rgba(255,255,255,.12);border-color:transparent}
+.tb button.on,.tb button.on:hover{background:rgba(255,255,255,.24);border-color:rgba(255,255,255,.18);color:#fff}
+.tb button svg{color:#eef2f7}
+.hint{font-size:11.5px}
+.ntr .vb{height:5px!important;min-height:5px!important}
+.ntr .vb i{background:#6d819b!important}
+.ntr .dd{height:21px}
+.ntr .dd select{height:19px;font-size:12px}
+.ntr .dd::after{top:8px}
+.ntr .tg{height:21px}
+.ntr .r0 .tyi{color:#7d8b9e}
+.ntr .nm{color:#c8d0da}
+.ntr .grp button{color:#a2aebd}
+.ntr .grp button svg{opacity:.85}
+.ntr .dd select{color:#b1bbc8}
+.ntr .dd svg.ic{color:#768498}
+.ntr .tg{color:#a2aebd}
+.ntr .tg svg{opacity:.85}
+.ntr{background:#232c38}
+.ntr.sel{background:#2b3544}
+.ntr.sel .dd,.ntr.sel .tg{background:rgba(0,0,0,.18)}
+.ntr.sel .tg.on{background:#4f6f91}
 </style>
 <script>/* abcjs 6.7.3 – notovy zapis, licencia MIT (Paul Rosen, Gregory Dyke)
 /**!

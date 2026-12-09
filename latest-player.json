@@ -1,6 +1,6 @@
 {
-  "version": "1.0.121",
+  "version": "1.0.122",
   "url": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/player/Korgus%20Player.exe",
   "libmpv": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/player/libmpv-2.zip",
-  "notes": "Commander: hľadanie súborov ako v TC (tlačidlo Hľadať pred FTP, Alt+F7). Záložky Všeobecné (masky, vylúčenie za |, RegEx, viac priečinkov a disky, hĺbka, hľadanie textu v ANSI/UTF-8/UTF-16, celé slová, neobsahuje) a Rozšírené (dátum, vek, veľkosť, atribúty). Výsledky sa ukážu v paneli, dajú sa kopírovať aj mazať; „..“ vráti zoznam."
+  "notes": "Commander: hľadanie je počas behu vidieť – okno ukazuje prehľadávaný priečinok, počet a priebežný zoznam nájdených súborov, tlačidlo Zastaviť (aj Esc). Po skončení idú výsledky do panela."
 }

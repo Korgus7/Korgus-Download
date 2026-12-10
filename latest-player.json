@@ -1,6 +1,6 @@
 {
-  "version": "1.0.122",
+  "version": "1.0.123",
   "url": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/player/Korgus%20Player.exe",
   "libmpv": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/player/libmpv-2.zip",
-  "notes": "Commander: hľadanie je počas behu vidieť – okno ukazuje prehľadávaný priečinok, počet a priebežný zoznam nájdených súborov, tlačidlo Zastaviť (aj Esc). Po skončení idú výsledky do panela."
+  "notes": "iPhone: fotky HEIC vlastným dekodérom (bez rozšírení zo Store), aj v náhľadoch a v hromadnom prevode do JPG/PNG. Live Photo ako jedna položka – odznak LIVE prehrá video, kopírovanie, presun, mazanie a premenovanie aj s videom. Náhľady videí z iPhonu (HEVC) aj bez kodeku zo Store."
 }

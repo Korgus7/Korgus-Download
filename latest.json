@@ -1,13 +1,13 @@
 {
-  "version": "1.0.238",
+  "version": "1.0.241",
   "url": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/KorgusSequencer-Setup.exe",
-  "notes": "Nová ikona programu (biela so štvorčekmi). Jemnejší vzhľad: jedno písmo Segoe UI bez tučného, biele ikony na lištách, tlmenejšie a tmavšie hlavičky stôp, tenší posuvník hlasitosti, menšie výbery, modrý pás pri načítaní.",
+  "notes": "Korgus Master: radar ako TC (viditeľné kruhy aj čiary zo stredu, farby v pásmach voči cieľu, stupnica okolo dookola), tlačidlá štýlov navrchu, menšie sivé gombíky, pri číslach len skratky (INT, TP, LRA…), všetky vysvetlivky pod „?“.",
   "files": [
     {
       "name": "Korgus Sequencer.exe",
       "url": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/Korgus%20Sequencer.exe",
-      "size": 14727680,
-      "sha256": "0c950b91b279ce969bb734b1f3d4481347a33a4c4069fb1af747ed0271f29912"
+      "size": 14743040,
+      "sha256": "801638674e31118c931da2d56e47594f62b23a66989f0ee1fd90ee2804c93b25"
     },
     {
       "name": "Korgus Inspiria.vst3",
@@ -22,5 +22,5 @@
       "sha256": "534f36c8842025cc83686a68379aeba3dd6410d79b375892e82e5ec7c3cf183a"
     }
   ],
-  "notes_en": "New program icon (white with squares). Softer look: one Segoe UI font without bold, white icons on the bars, calmer and darker track headers, thinner volume slider, smaller selectors, blue loading bar."
+  "notes_en": "Korgus Master: radar like TC (visible rings and spokes, colours in bands against the target, scale all round), style buttons at the top, smaller grey knobs, only abbreviations by the numbers (INT, TP, LRA…), all explanations under \"?\"."
 }

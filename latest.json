@@ -1,13 +1,13 @@
 {
-  "version": "1.0.242",
+  "version": "1.0.243",
   "url": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/KorgusSequencer-Setup.exe",
-  "notes": "Korgus Master: nový gombík Charakter – farba štýlu pred mastrom (EQ, de-esser, harmonické basov, saturácia, šírka nad 160 Hz), ako v MnauCute. Pod meračom graf EQ štýlu so spektrom výstupu a tabuľka kompresie pásiem.",
+  "notes": "Korgus Master: čísla, merač L/R a Mid/Side natiahnuté na výšku radaru, nápis Meranie sa už neprekrýva.",
   "files": [
     {
       "name": "Korgus Sequencer.exe",
       "url": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/Korgus%20Sequencer.exe",
       "size": 14784000,
-      "sha256": "5d352db66efddbe76effa4c687e2e7c0513e07c1a7e044011586a5b2db1d7e8b"
+      "sha256": "7cf88fa4c2b16c297b799c170b547106c66294cb489b2a353b5c971e85c7926f"
     },
     {
       "name": "Korgus Inspiria.vst3",
@@ -22,5 +22,5 @@
       "sha256": "534f36c8842025cc83686a68379aeba3dd6410d79b375892e82e5ec7c3cf183a"
     }
   ],
-  "notes_en": "Korgus Master: new Character knob – the style's colour before the master (EQ, de-esser, bass harmonics, saturation, width above 160 Hz), as in MnauCut. Under the meter the style's EQ graph with the output spectrum and the band compression table."
+  "notes_en": "Korgus Master: numbers, L/R meter and Mid/Side stretched to the radar's height, the Measuring label no longer overlaps."
 }

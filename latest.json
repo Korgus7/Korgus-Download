@@ -1,13 +1,13 @@
 {
-  "version": "1.0.241",
+  "version": "1.0.242",
   "url": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/KorgusSequencer-Setup.exe",
-  "notes": "Korgus Master: radar ako TC (viditeľné kruhy aj čiary zo stredu, farby v pásmach voči cieľu, stupnica okolo dookola), tlačidlá štýlov navrchu, menšie sivé gombíky, pri číslach len skratky (INT, TP, LRA…), všetky vysvetlivky pod „?“.",
+  "notes": "Korgus Master: nový gombík Charakter – farba štýlu pred mastrom (EQ, de-esser, harmonické basov, saturácia, šírka nad 160 Hz), ako v MnauCute. Pod meračom graf EQ štýlu so spektrom výstupu a tabuľka kompresie pásiem.",
   "files": [
     {
       "name": "Korgus Sequencer.exe",
       "url": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/Korgus%20Sequencer.exe",
-      "size": 14743040,
-      "sha256": "801638674e31118c931da2d56e47594f62b23a66989f0ee1fd90ee2804c93b25"
+      "size": 14784000,
+      "sha256": "5d352db66efddbe76effa4c687e2e7c0513e07c1a7e044011586a5b2db1d7e8b"
     },
     {
       "name": "Korgus Inspiria.vst3",
@@ -22,5 +22,5 @@
       "sha256": "534f36c8842025cc83686a68379aeba3dd6410d79b375892e82e5ec7c3cf183a"
     }
   ],
-  "notes_en": "Korgus Master: radar like TC (visible rings and spokes, colours in bands against the target, scale all round), style buttons at the top, smaller grey knobs, only abbreviations by the numbers (INT, TP, LRA…), all explanations under \"?\"."
+  "notes_en": "Korgus Master: new Character knob – the style's colour before the master (EQ, de-esser, bass harmonics, saturation, width above 160 Hz), as in MnauCut. Under the meter the style's EQ graph with the output spectrum and the band compression table."
 }

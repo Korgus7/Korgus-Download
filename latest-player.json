@@ -1,6 +1,6 @@
 {
-  "version": "1.0.123",
+  "version": "1.0.125",
   "url": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/player/Korgus%20Player.exe",
   "libmpv": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/player/libmpv-2.zip",
-  "notes": "iPhone: fotky HEIC vlastným dekodérom (bez rozšírení zo Store), aj v náhľadoch a v hromadnom prevode do JPG/PNG. Live Photo ako jedna položka – odznak LIVE prehrá video, kopírovanie, presun, mazanie a premenovanie aj s videom. Náhľady videí z iPhonu (HEVC) aj bez kodeku zo Store."
+  "notes": "Commander: pri F7 a v ostatných oknách sa dá hneď písať, políčko má jasný rámik. Okná sú menšie a krajšie. Hviezdička označuje aj na FTP. Pri kopírovaní sa hotové súbory priebežne odznačujú, po zrušení ostanú označené len neprenesené. Klik na lištu F3–F8 už neprepne panel a klávesnica sa po zavretí okna nestráca."
 }

@@ -1,13 +1,13 @@
 {
-  "version": "1.0.247",
+  "version": "1.0.248",
   "url": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/KorgusSequencer-Setup.exe",
-  "notes": "Efekty stopy: riadok vyzerá ako výber nástroja, vedľa tlačidlo FX (otvorí okná efektov). Pridať efekt je tmavý panel pri stope s hľadaním – opravené, že sa raz otvoril a raz nie. Miesto pod stopami je užšie, pravý klik naň = pridať stopu (audio, nástroj, bicie).",
+  "notes": "Efekty stopy: kompaktný tmavý zoznam ako pri výbere nástroja, FX ho rozbalí; Pridať efekt aj v mixpulte; tmavé panely aj v mixpulte; tmavý posuvník. Korgus EQ a ostatné efekty Korgus majú jasnejšie farby (ako FabFilter). Markery 3–9 (Insert = pridať, Numpad 3–9 = skok), zamknutie časti, audio klipy sa režú bez lupnutia.",
   "files": [
     {
       "name": "Korgus Sequencer.exe",
       "url": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/Korgus%20Sequencer.exe",
-      "size": 14847488,
-      "sha256": "10fcb473eb984e2acb8c96839b311f6cb4f0e775e1e7e9ebd4f9e0466394e8f0"
+      "size": 14853632,
+      "sha256": "2b559e16ed34c3883fa1030a17a6bd173e2b18f686bdb8bcf8d36e0d567ac2c6"
     },
     {
       "name": "Korgus Inspiria.vst3",
@@ -18,9 +18,9 @@
     {
       "name": "korgus-ui.html",
       "url": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/korgus-ui.html",
-      "size": 1383408,
-      "sha256": "1f4819ee740b3bc04f7fe7a1648401e4bc332d31e100e0b24cfd4bf1080ac252"
+      "size": 1389653,
+      "sha256": "bb66ffe8a2cd26f3512f1d47f95c58cf4c516532db41b1fe76e510ecd66bd4ef"
     }
   ],
-  "notes_en": "Track effects: the row looks like the instrument selector, with an FX button next to it (opens the effect windows). Add effect is a dark panel by the track with search – fixed it opening only every other time. The space below the tracks is narrower, right-click it = add a track (audio, instrument, drums)."
+  "notes_en": "Track effects: a compact dark list like the instrument selector, FX opens it; Add effect in the mixer too; dark panels in the mixer; dark scrollbar. Korgus EQ and the other Korgus effects have brighter colours (like FabFilter). Markers 3–9 (Insert = add, Numpad 3–9 = jump), lock part, audio clips cut without clicks."
 }

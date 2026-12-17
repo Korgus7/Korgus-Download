@@ -1,19 +1,19 @@
 {
-  "version": "1.0.249",
+  "version": "1.0.251",
   "url": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/KorgusSequencer-Setup.exe",
   "notes": "Rýchlejší štart: zvuky projektu sa už nenačítavajú v hlavnom vlákne (predtým to brzdilo asi 8 s), úvodná obrazovka zmizne skôr. Inspiria pripraví klavír rýchlejšie (všetky jadrá procesora). Info riadok odstránený, výber mriežky a tmavé panely ploché bez tieňa.",
   "files": [
     {
       "name": "Korgus Sequencer.exe",
       "url": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/Korgus%20Sequencer.exe",
-      "size": 14884352,
-      "sha256": "3572305c37012729fd7d5f30f136aae6b5ec74501c7a6c59458919f1f9013e57"
+      "size": 14882816,
+      "sha256": "6ad09253c72fa138fe3570f82e7107ead2758df126a23d8ac5836f85508713df"
     },
     {
       "name": "Korgus Inspiria.vst3",
       "url": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/Korgus%20Inspiria.vst3",
-      "size": 46850048,
-      "sha256": "64854b51766b5f844e1e5ad7b56bf9311577f7f361527a9dd54f759e4d45c7c0"
+      "size": 46857728,
+      "sha256": "bff3118d6e9d20b70a9bd74793e33b3848b8061f0801507af37b7e52bc352991"
     },
     {
       "name": "korgus-ui.html",

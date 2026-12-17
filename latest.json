@@ -1,13 +1,13 @@
 {
-  "version": "1.0.246",
+  "version": "1.0.247",
   "url": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/KorgusSequencer-Setup.exe",
-  "notes": "Efekty stopy: jeden riadok Efekty (počet) a okienko so zoznamom – vypínač, poradie ťahaním, klik na meno = okno efektu, odstránenie, Pridať efekt s hľadaním. Rozbaľovacie zoznamy v hlavičke stopy ako tmavý panel, vstup so skupinami Stereo / Mono.",
+  "notes": "Efekty stopy: riadok vyzerá ako výber nástroja, vedľa tlačidlo FX (otvorí okná efektov). Pridať efekt je tmavý panel pri stope s hľadaním – opravené, že sa raz otvoril a raz nie. Miesto pod stopami je užšie, pravý klik naň = pridať stopu (audio, nástroj, bicie).",
   "files": [
     {
       "name": "Korgus Sequencer.exe",
       "url": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/Korgus%20Sequencer.exe",
-      "size": 14843392,
-      "sha256": "0c36582154f4972ff9ec9345ab0d3177936ae6e4a225f2f785c0cff558aa57e9"
+      "size": 14847488,
+      "sha256": "10fcb473eb984e2acb8c96839b311f6cb4f0e775e1e7e9ebd4f9e0466394e8f0"
     },
     {
       "name": "Korgus Inspiria.vst3",
@@ -18,9 +18,9 @@
     {
       "name": "korgus-ui.html",
       "url": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/korgus-ui.html",
-      "size": 1379432,
-      "sha256": "f971a978f5f863f594c2c4a790e451597c9599853f7f657e1ed2bc58deac4ddc"
+      "size": 1383408,
+      "sha256": "1f4819ee740b3bc04f7fe7a1648401e4bc332d31e100e0b24cfd4bf1080ac252"
     }
   ],
-  "notes_en": "Track effects: one Effects (count) row and a list window – power, drag to reorder, click the name = effect window, remove, Add effect with search. Track header drop-downs as a dark panel, input with Stereo / Mono groups."
+  "notes_en": "Track effects: the row looks like the instrument selector, with an FX button next to it (opens the effect windows). Add effect is a dark panel by the track with search – fixed it opening only every other time. The space below the tracks is narrower, right-click it = add a track (audio, instrument, drums)."
 }

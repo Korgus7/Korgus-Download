@@ -1,7 +1,7 @@
 {
   "version": "1.0.249",
   "url": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/KorgusSequencer-Setup.exe",
-  "notes": "Rýchlejšie otvorenie projektu so zvukom (wavky sa načítajú na pozadí). Nové: nástroj Rozsah (úsek naprieč stopami – Delete, Ctrl+C/X/V/D), natiahnutie audia v čase (Alt + pravý okraj klipu), Kvantizovať audio (údery do mriežky), take-y pod sebou (comping), priečinkové stopy.",
+  "notes": "Rýchlejší štart: zvuky projektu sa už nenačítavajú v hlavnom vlákne (predtým to brzdilo asi 8 s), úvodná obrazovka zmizne skôr. Inspiria pripraví klavír rýchlejšie (všetky jadrá procesora). Info riadok odstránený, výber mriežky a tmavé panely ploché bez tieňa.",
   "files": [
     {
       "name": "Korgus Sequencer.exe",
@@ -13,14 +13,14 @@
       "name": "Korgus Inspiria.vst3",
       "url": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/Korgus%20Inspiria.vst3",
       "size": 46850048,
-      "sha256": "b5abb1d48725652873162669b77b10631a076295de752c1cada371c94cf7ae1b"
+      "sha256": "64854b51766b5f844e1e5ad7b56bf9311577f7f361527a9dd54f759e4d45c7c0"
     },
     {
       "name": "korgus-ui.html",
       "url": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/korgus-ui.html",
-      "size": 1410956,
-      "sha256": "b0ca6c47bad046e30fb17558a8e411ab7b65e1ca6090ee2212cf9c57ca7228eb"
+      "size": 1410717,
+      "sha256": "4d0c1ce3a6841ef428663836408d6d588e4e023cfc419b9b3a5586d0f8846d67"
     }
   ],
-  "notes_en": "Faster opening of projects with audio (wav files load in the background). New: Range tool (range across tracks – Delete, Ctrl+C/X/V/D), audio time stretch (Alt + right clip edge), Quantize audio (hits to the grid), takes in lanes (comping), folder tracks."
+  "notes_en": "Faster start: project sounds no longer load in the main thread (it used to stall about 8 s), the splash screen goes away sooner. Inspiria gets the piano ready faster (all CPU cores). Info line removed, grid selector and dark panels flat without shadow."
 }

@@ -1,13 +1,13 @@
 {
-  "version": "1.0.248",
+  "version": "1.0.249",
   "url": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/KorgusSequencer-Setup.exe",
-  "notes": "Efekty stopy: kompaktný tmavý zoznam ako pri výbere nástroja, FX ho rozbalí; Pridať efekt aj v mixpulte; tmavé panely aj v mixpulte; tmavý posuvník. Korgus EQ a ostatné efekty Korgus majú jasnejšie farby (ako FabFilter). Markery 3–9 (Insert = pridať, Numpad 3–9 = skok), zamknutie časti, audio klipy sa režú bez lupnutia.",
+  "notes": "Rýchlejšie otvorenie projektu so zvukom (wavky sa načítajú na pozadí). Nové: nástroj Rozsah (úsek naprieč stopami – Delete, Ctrl+C/X/V/D), natiahnutie audia v čase (Alt + pravý okraj klipu), Kvantizovať audio (údery do mriežky), take-y pod sebou (comping), priečinkové stopy.",
   "files": [
     {
       "name": "Korgus Sequencer.exe",
       "url": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/Korgus%20Sequencer.exe",
-      "size": 14853632,
-      "sha256": "2b559e16ed34c3883fa1030a17a6bd173e2b18f686bdb8bcf8d36e0d567ac2c6"
+      "size": 14884352,
+      "sha256": "3572305c37012729fd7d5f30f136aae6b5ec74501c7a6c59458919f1f9013e57"
     },
     {
       "name": "Korgus Inspiria.vst3",
@@ -18,9 +18,9 @@
     {
       "name": "korgus-ui.html",
       "url": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/korgus-ui.html",
-      "size": 1389653,
-      "sha256": "bb66ffe8a2cd26f3512f1d47f95c58cf4c516532db41b1fe76e510ecd66bd4ef"
+      "size": 1410956,
+      "sha256": "b0ca6c47bad046e30fb17558a8e411ab7b65e1ca6090ee2212cf9c57ca7228eb"
     }
   ],
-  "notes_en": "Track effects: a compact dark list like the instrument selector, FX opens it; Add effect in the mixer too; dark panels in the mixer; dark scrollbar. Korgus EQ and the other Korgus effects have brighter colours (like FabFilter). Markers 3–9 (Insert = add, Numpad 3–9 = jump), lock part, audio clips cut without clicks."
+  "notes_en": "Faster opening of projects with audio (wav files load in the background). New: Range tool (range across tracks – Delete, Ctrl+C/X/V/D), audio time stretch (Alt + right clip edge), Quantize audio (hits to the grid), takes in lanes (comping), folder tracks."
 }

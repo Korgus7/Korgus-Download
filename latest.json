@@ -1,13 +1,13 @@
 {
-  "version": "1.0.243",
+  "version": "1.0.244",
   "url": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/KorgusSequencer-Setup.exe",
-  "notes": "Korgus Master: čísla, merač L/R a Mid/Side natiahnuté na výšku radaru, nápis Meranie sa už neprekrýva.",
+  "notes": "Aranžmán ako v Cubase: dvojklik = časť medzi L a R, časť pustená pod poslednou stopou = nová stopa, krivka nábehu a stíšenia audio klipu (úchytka tvaru), Opakovať (Ctrl+K), zdieľané kópie (Alt+Shift), Stlmiť časť (Shift+M, nástroj 7), Rozdeliť na L a R (Shift+X), posun Ctrl+šípky, názov a farba časti, prelínanie (X), Zlúčiť MIDI v slučke, Vymazať čas / Vložiť ticho L–R. Korgus Meter: čísla na výšku radaru.",
   "files": [
     {
       "name": "Korgus Sequencer.exe",
       "url": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/Korgus%20Sequencer.exe",
-      "size": 14784000,
-      "sha256": "7cf88fa4c2b16c297b799c170b547106c66294cb489b2a353b5c971e85c7926f"
+      "size": 14811136,
+      "sha256": "4e717ad0bd439973f9a52486dcca78c25be388ed385aa4db91790078eee96a08"
     },
     {
       "name": "Korgus Inspiria.vst3",
@@ -18,9 +18,9 @@
     {
       "name": "korgus-ui.html",
       "url": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/korgus-ui.html",
-      "size": 1327135,
-      "sha256": "534f36c8842025cc83686a68379aeba3dd6410d79b375892e82e5ec7c3cf183a"
+      "size": 1352548,
+      "sha256": "9a969e79666fa5dfa2650203ab14e8d3cea6b3c8def422024a425f3503b053dc"
     }
   ],
-  "notes_en": "Korgus Master: numbers, L/R meter and Mid/Side stretched to the radar's height, the Measuring label no longer overlaps."
+  "notes_en": "Arrangement like Cubase: double-click = part between L and R, a part dropped below the last track = new track, audio clip fade curves (shape handle), Repeat (Ctrl+K), shared copies (Alt+Shift), Mute part (Shift+M, tool 7), Split at L and R (Shift+X), nudge Ctrl+arrows, part name and colour, crossfade (X), Merge MIDI in loop, Delete time / Insert silence L–R. Korgus Meter: numbers at the height of the radar."
 }

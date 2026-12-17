@@ -1,13 +1,13 @@
 {
-  "version": "1.0.245",
+  "version": "1.0.246",
   "url": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/KorgusSequencer-Setup.exe",
-  "notes": "Mriežka v aranžmáne (Takt, Doba, 1/8, 1/16, Vyp): časti sa dajú posúvať, kopírovať a skracovať aj po dobách a šestnástinách. Info riadok nad stopami: názov, začiatok, koniec, dĺžka, transpozícia, sila úderu, hlasitosť a stlmenie označenej časti. Opravené Ctrl+D (kópie sa už neskracujú), krúžky na tvar nábehu aj v editore vlny.",
+  "notes": "Efekty stopy: jeden riadok Efekty (počet) a okienko so zoznamom – vypínač, poradie ťahaním, klik na meno = okno efektu, odstránenie, Pridať efekt s hľadaním. Rozbaľovacie zoznamy v hlavičke stopy ako tmavý panel, vstup so skupinami Stereo / Mono.",
   "files": [
     {
       "name": "Korgus Sequencer.exe",
       "url": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/Korgus%20Sequencer.exe",
-      "size": 14820352,
-      "sha256": "8026018042c572d9d76c55cff330ede8dd94a21fe09334f43321e832bb60137a"
+      "size": 14843392,
+      "sha256": "0c36582154f4972ff9ec9345ab0d3177936ae6e4a225f2f785c0cff558aa57e9"
     },
     {
       "name": "Korgus Inspiria.vst3",
@@ -18,9 +18,9 @@
     {
       "name": "korgus-ui.html",
       "url": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/korgus-ui.html",
-      "size": 1362250,
-      "sha256": "1251f6f215fefa2adbcc346fe427b6225793b25bae660e4bec24a5fd1983f66d"
+      "size": 1379432,
+      "sha256": "f971a978f5f863f594c2c4a790e451597c9599853f7f657e1ed2bc58deac4ddc"
     }
   ],
-  "notes_en": "Grid in the arrangement (Bar, Beat, 1/8, 1/16, Off): parts can be moved, copied and resized by beats and sixteenths. Info line above the tracks: name, start, end, length, transpose, velocity, volume and mute of the selected part. Fixed Ctrl+D (copies no longer get shorter), fade shape circles in the wave editor too."
+  "notes_en": "Track effects: one Effects (count) row and a list window – power, drag to reorder, click the name = effect window, remove, Add effect with search. Track header drop-downs as a dark panel, input with Stereo / Mono groups."
 }

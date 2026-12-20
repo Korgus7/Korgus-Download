@@ -1,6 +1,6 @@
 {
-  "version": "1.0.125",
+  "version": "1.0.126",
   "url": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/player/Korgus%20Player.exe",
   "libmpv": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/player/libmpv-2.zip",
-  "notes": "Commander: pri F7 a v ostatných oknách sa dá hneď písať, políčko má jasný rámik. Okná sú menšie a krajšie. Hviezdička označuje aj na FTP. Pri kopírovaní sa hotové súbory priebežne odznačujú, po zrušení ostanú označené len neprenesené. Klik na lištu F3–F8 už neprepne panel a klávesnica sa po zavretí okna nestráca."
+  "notes": "Videá .LRF z dronov DJI sa otvárajú ako video. Nová položka „Zbaliť do ZIP…“ v pravom kliku na označené súbory. Titulky vo videu (napr. údaje z DJI) sa dajú vypnúť v Titulky / zvuk → Zobrazovať titulky. Klik do videa v náhľade ho otvorí na celú obrazovku."
 }

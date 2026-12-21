@@ -1,6 +1,6 @@
 {
-  "version": "1.0.126",
+  "version": "1.0.127",
   "url": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/player/Korgus%20Player.exe",
   "libmpv": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/player/libmpv-2.zip",
-  "notes": "Videá .LRF z dronov DJI sa otvárajú ako video. Nová položka „Zbaliť do ZIP…“ v pravom kliku na označené súbory. Titulky vo videu (napr. údaje z DJI) sa dajú vypnúť v Titulky / zvuk → Zobrazovať titulky. Klik do videa v náhľade ho otvorí na celú obrazovku."
+  "notes": "Celá obrazovka sa otvorí na monitore, kde je Player. Ctrl+C / Ctrl+X / Ctrl+V so súbormi ako v Prieskumníku (aj pravý klik). Ťahanie súborov ako vo Windows – na tom istom disku presun, na iný disk kópia (Ctrl kopíruje, Shift presúva), bez otázok. Hodnotenie a farebné štítky odstránené."
 }

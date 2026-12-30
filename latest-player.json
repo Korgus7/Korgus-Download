@@ -1,6 +1,6 @@
 {
-  "version": "1.0.127",
+  "version": "1.0.129",
   "url": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/player/Korgus%20Player.exe",
   "libmpv": "https://raw.githubusercontent.com/Korgus7/Korgus-Download/main/player/libmpv-2.zip",
-  "notes": "Celá obrazovka sa otvorí na monitore, kde je Player. Ctrl+C / Ctrl+X / Ctrl+V so súbormi ako v Prieskumníku (aj pravý klik). Ťahanie súborov ako vo Windows – na tom istom disku presun, na iný disk kópia (Ctrl kopíruje, Shift presúva), bez otázok. Hodnotenie a farebné štítky odstránené."
+  "notes": "Fotka otvorená z Prieskumníka sa ukáže veľká a Player príde dopredu, aj keď už beží. Commander: kopírovanie na pozadí sa dá vrátiť tlačidlom Do popredia; klik vedľa diskov už neotvára panel Disky; odpojenie FTP sa nezasekne. Opravy v hromadnom premenovaní a porovnaní obsahu."
 }
